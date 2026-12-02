@@ -1,0 +1,23 @@
+# Copy to settings.yaml and fill in. Secrets go in .env, not here.
+mode: dry_run            # only dry_run exists until Stage 3
+platform: console        # console | pc  -- which half of each tip list to act on
+
+# Right-click a channel in Discord (Developer Mode on) -> Copy Channel ID
+tip_channel_ids: []      # e.g. [123456789012345678]
+trusted_author_ids: []   # optional: only these users' posts count as tips
+report_channel_id: null  # private channel for dry-run reports (or leave null)
+owner_user_id: null      # you; used for kill-switch permissions later
+
+merge_window_seconds: 8
+llm_enabled: true
+llm_model: claude-opus-5-5
+db_path: data/fcagent.db
+log_path: data/fcagent.log
+
+limits:
+  searches_per_hour: 500
+  searches_per_day: 1500
+  max_coins_per_trade: 50000
+  max_coins_per_day: 200000
+  max_daily_loss: 50000
+  max_open_exposure: 300000
