@@ -11,6 +11,7 @@ Facts here came from the user or from documents they supplied. They override gen
 ## How to use it
 1. Read the reference file(s) that match the question. Read only what you need:
    - `reference/market-basics.md`: tax, price steps, market rhythm, how prices move
+   - `reference/trading-methods.md`: the playbook (sniping margins, buy windows, OOP, EVOs, MM, icons...)
    - `reference/promos-and-calendar.md`: promos, content drops, card types (TOTW, RTTK, Future Stars...)
    - `reference/tipsters.md`: the tip server, tip formats, what each tipster's signals mean
    - `reference/futsnipingbot.md`: how the sniping bot works and how it's controlled

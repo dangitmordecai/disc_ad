@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 .pytest_cache/
 app.db
+.claude/skills/fc27-trading/inbox/processed/*.pdf
